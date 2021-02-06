@@ -1,1 +1,0 @@
-The Item ID filter will include any items which match the given Item ID. You can find Item ID's with useful addons like idTip, or by looking up your item on a website like [Wowhead](https://wowhead.com). If using a site like Wowhead, you can normally find the id of the item in the URL bar. It should say something like 'item=' followed by some numbers, those numbers are the ID.
