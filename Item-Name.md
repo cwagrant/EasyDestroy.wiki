@@ -1,3 +1,0 @@
-The Item Name filter allows you to search for items that have the text you enter in the name. This is a **partial** search and therefore any item matching the text will be included. The text you enter is not case-sensitive.
-
-E.g. if you type "Shadowlace" then you will get any equipable items that have the name Shadowlace in them, such as **[Shadowlace Cuffs](https://www.wowhead.com/item=173222/shadowlace-cuffs?bonus=6893)**, or **[Shadowlace Cord](https://www.wowhead.com/item=173221/shadowlace-cord?bonus=6893)**.
