@@ -8,7 +8,7 @@ This documentation is to help you with getting to use the filter system to the f
 Filters come in two types, searches and blacklists. A search is just that, it allows you to search your bags for items to disenchant. Any item in your bag that meets the criteria of the search will be included - with some basic exceptions filtered out by default.
 
 ## The User Interface
-EasyDestroy has 2 windows that you will use. The Easy Destroy (a.k.a. "main window) and the Filter Editor window. 
+EasyDestroy has 2 windows that you will use. The Easy Destroy (a.k.a. "Item") window and the Filter Editor window. 
 
 ### The Item Window
 The main window shows you what items you will be disenchanting. The top item in the list is always the item that will be disenchanted when you click the Disenchant button. This window allows you to select from the list of your saved Searches and/or Blacklists based on which boxes are checked. If both boxes are checked, the drop down menu will include both Searches and Blacklists, separated by a line with Searches on top and Blacklists on the bottom.
