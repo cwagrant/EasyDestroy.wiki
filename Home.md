@@ -4,8 +4,9 @@ EasyDestroy is meant to make your life easier when it comes to mass-disenchantin
 This documentation is to help you with getting to use the filter system to the fullest.
 
 # Getting Started
+EasyDestroy works by using filters to include or exclude items from a list of items it generates from the items in your bags.  That is to say, it searches your bags for items that meet the criteria you set in a filter.
 
-Filters come in two types, searches and blacklists. A search is just that, it allows you to search your bags for items to disenchant. Any item in your bag that meets the criteria of the search will be included - with some basic exceptions filtered out by default.
+Filters come in two types, Searches and Blacklists. A search is just that, it allows you to search your bags for items to disenchant. Any item in your bag that meets the criteria of the search will be included - with some basic exceptions filtered out by default.
 
 ## The User Interface
 EasyDestroy has 2 windows that you will use. The Easy Destroy (a.k.a. "Item") window and the Filter Editor window. 
@@ -30,4 +31,4 @@ The default filter currently:
 Searches allow you to find items in your bags that meet the criteria you set (a.k.a. a whitelist). Only the active search criteria in the Filter Editor window are used when filtering for items to show.
 
 ### Blacklists
-Blacklists allow you to exclude items from your bags from searches. While only an active search is used when finding items to show you, all blacklists are active at all times. When you are editing a 
+Blacklists allow you to exclude items from your bags from searches. While only an active search is used when finding items to show you, all blacklists are active at all times. When you are editing a blacklist, you will see the items it is going to exclude from your normal searches. 
