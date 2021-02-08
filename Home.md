@@ -24,6 +24,7 @@ When you are editing Blacklist in the Filter Editor, you will see which items th
 ## Filters
 ### Default Filter
 The default filter currently:
+* Only includes items that are Common, Uncommon, Rare, or Epic.
 * Only includes items that are Weapons or Armor.
 * Does not include Armor items that have the sub-type of Cosmetic (Note: Blizzard does not always mark all cosmetic items correctly.)
 
@@ -32,3 +33,6 @@ Searches allow you to find items in your bags that meet the criteria you set (a.
 
 ### Blacklists
 Blacklists allow you to exclude items from your bags from searches. While only an active search is used when finding items to show you, all blacklists are active at all times. When you are editing a blacklist, you will see the items it is going to exclude from your normal searches. 
+
+## Item Blacklist
+The Item Blacklist allows you to identify individual items that should be blacklisted from your inventory. The Item Blacklist is universal, like blacklist filters. When in the Item Blacklist options window, you can click on items in the top "Items in Bags" window and add them to the blacklist. You can remove items from the Item Blacklist by clicking them in the lower "Items in Blacklist" window to remove them.
