@@ -4,6 +4,9 @@ A Filter "Type" refers to the actual information you filter. E.g. An Item Level 
     * Item ID
     * Item Level
     * Item Quality
+    * Item Count
+    * Item Types (Equipment, Herbs, and Ore)
+
 * Complex - These filters are normally somewhat self-explanatory, but have some strange behaviors that should be noted.
     * Ignore BOE Items by Quality
     * Ignore Items in Equipment Sets
